@@ -1,6 +1,7 @@
 import 'package:bingo/bingo.dart';
 import 'package:flutter/material.dart';
 import 'package:mizan_app/core/const/constants.dart';
+import 'package:mizan_app/core/helper/data_base_helper.dart';
 import 'package:mizan_app/core/routes/app_routes.dart';
 import 'package:mizan_app/core/shared_widget/field_widget.dart';
 import 'package:mizan_app/features/installments/ui/widgets/small_button.dart';
@@ -144,6 +145,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                         title: "تسجيل خروج",
                         ontap: () {
                           Bingo.clear();
+                          DataBaseHelper.instance.clearInstallment();
                           Navigator.of(context).popAndPushNamed(AppRoutes.splash.name);
                         },
                         color: kPrimaryColor3,

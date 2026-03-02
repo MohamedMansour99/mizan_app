@@ -53,7 +53,7 @@ class DataBaseHelper {
     return await db.delete("installments", where: "id = ?", whereArgs: [id]);
   }
 
-  Future clearUsers() async {
+  Future clearInstallment() async {
     Database db = await database;
     await db.delete('installments');
   }
